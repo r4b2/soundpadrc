@@ -21,5 +21,5 @@ dependencies = ["xmltodict"]
 # license-files = ["LICEN[CS]E*"]
 
 [project.urls]
-Homepage = "https://github.com/yggdrion/soundpadrc"
-Issues = "https://github.com/yggdrion/soundpadrc/issues"
+Homepage = "https://github.com/r4b2/soundpadrc"
+Issues = "https://github.com/r4b2/soundpadrc/issues"
